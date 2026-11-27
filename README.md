@@ -3,6 +3,9 @@ Project Overview
 This project demonstrates the deployment of a secure AWS infrastructure using VPC, EC2, Apache Web Server, and Amazon RDS MySQL.
 
 Architecture Diagram
+![Architecture Diagram](./AWS_web
+.png)
+VPC
 
 ![Architecture Diagram](./instance.png)
 
