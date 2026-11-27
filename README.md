@@ -4,6 +4,8 @@ This project demonstrates the deployment of a secure AWS infrastructure using VP
 
 Architecture Diagram
 
+![Architecture Diagram](./instance.png)
+
 ![Architecture Diagram](./resource_Map.png)
 VPC Configuration
 Created a custom VPC with the following CIDR block:
@@ -11,7 +13,7 @@ Created a custom VPC with the following CIDR block:
 10.0.0.0/16
 VPC Screenshot
 
-![Architecture Diagram](./vpc.png)
+![Architecture Diagram](./VPC.png)
 VPC
 
 Subnet Configuration
@@ -59,7 +61,7 @@ Participant Name
 Competition Identifier
 Website Screenshot
 
-![Architecture Diagram](./website.png)
+![Architecture Diagram](./Website.png)
 
 WebsiteURL: http://3.107.176.123/
 
@@ -72,7 +74,7 @@ Engine: MySQL
 Public Access: Disabled
 Database Screenshot
 
-![Architecture Diagram](./database.png)
+![Architecture Diagram](./Database.png)
 
 Security curity Group
 MySQL (3306)
